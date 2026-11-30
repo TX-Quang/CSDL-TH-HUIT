@@ -62,7 +62,18 @@ SELECT * FROM THENHANVIEN;
 
 Kiểm tra xem dữ liệu đã nhập có đúng số lượng và đúng mối liên hệ giữa các bảng hay chưa.
 
-## Yêu cầu 5 – Xóa cấu trúc
+## Yêu cầu 5 – Lưu dữ liệu dạng CSV
+
+Xuất dữ liệu của sáu bảng thành các file CSV riêng để lưu trữ và đưa lên Git. Đặt các file trong thư mục `TUAN1/data/`, đặt tên theo tên bảng và giữ nguyên tên cột ở dòng đầu tiên.
+
+Quy ước dữ liệu:
+
+- Lưu file bằng mã hóa UTF-8 để không mất dấu tiếng Việt.
+- Lưu ngày theo định dạng `YYYY-MM-DD`.
+- Ô trống trong CSV biểu thị giá trị `NULL`.
+- Những trường có dấu phẩy phải được đặt trong dấu nháy kép.
+
+## Yêu cầu 6 – Xóa cấu trúc
 
 Viết các lệnh xóa khóa ngoại và xóa sáu bảng đã tạo. Thực hiện đúng thứ tự để không vi phạm ràng buộc tham chiếu.
 

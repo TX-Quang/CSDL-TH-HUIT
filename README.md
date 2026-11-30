@@ -25,7 +25,14 @@ Các bảng trong bài gồm phòng ban, nhân viên, đề án, phân công, th
 └── TUAN1/
     ├── QLNV.sql
     ├── CONG_THUC_TUAN1.md
-    └── DE_BAI_TUAN1.md
+    ├── DE_BAI_TUAN1.md
+    └── data/
+        ├── PHONGBAN.csv
+        ├── NHANVIEN.csv
+        ├── DEAN.csv
+        ├── PHANCONG.csv
+        ├── THANNHAN.csv
+        └── THENHANVIEN.csv
 ```
 
 ## Tài liệu tuần 1
@@ -33,6 +40,19 @@ Các bảng trong bài gồm phòng ban, nhân viên, đề án, phân công, th
 - [File SQL tạo cơ sở dữ liệu quản lý nhân viên](./TUAN1/QLNV.sql)
 - [Công thức SQL tuần 1](./TUAN1/CONG_THUC_TUAN1.md)
 - [Đề bài thực hành tuần 1](./TUAN1/DE_BAI_TUAN1.md)
+
+### Dữ liệu CSV
+
+Các bảng được lưu thành các file CSV riêng trong thư mục [`TUAN1/data/`](./TUAN1/data/). Mỗi file tương ứng với một bảng trong cơ sở dữ liệu:
+
+- [PHONGBAN.csv](./TUAN1/data/PHONGBAN.csv)
+- [NHANVIEN.csv](./TUAN1/data/NHANVIEN.csv)
+- [DEAN.csv](./TUAN1/data/DEAN.csv)
+- [PHANCONG.csv](./TUAN1/data/PHANCONG.csv)
+- [THANNHAN.csv](./TUAN1/data/THANNHAN.csv)
+- [THENHANVIEN.csv](./TUAN1/data/THENHANVIEN.csv)
+
+Các file CSV dùng mã hóa UTF-8 và ngày tháng theo định dạng `YYYY-MM-DD`. Ô trống biểu thị giá trị `NULL` trong dữ liệu SQL.
 
 ## Cách thực hiện bài SQL
 
